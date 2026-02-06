@@ -24,7 +24,8 @@
     "start:backend": "bash start backend",
     "start:dashboard": "bash start dashboard",
     "setup:access": "npx tsx scripts/setup-access.ts",
-    "test:alpaca": "npx tsx scripts/test-alpaca.ts"
+    "test:alpaca": "npx tsx scripts/test-alpaca.ts",
+    "test:base-quote": "node --loader tsx scripts/base-swap-quote.ts USDC WETH 1"
   },
   "dependencies": {
     "@ai-sdk/anthropic": "^3.0.35",
@@ -36,15 +37,18 @@
     "@ai-sdk/openai": "^3.0.25",
     "@ai-sdk/xai": "^3.0.46",
     "@modelcontextprotocol/sdk": "^1.0.0",
+    "@openzeppelin/contracts": "^5.3.0",
     "agents": "^0.0.74",
     "ai": "^6.0.67",
     "openai": "^6.16.0",
+    "viem": "^2.23.0",
     "zod": "^3.23.8"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.3.14",
     "@cloudflare/workers-types": "^4.20241218.0",
     "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
     "typescript": "^5.7.2",
     "vitest": "^2.1.8",
     "wrangler": "^4.61.1"

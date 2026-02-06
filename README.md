@@ -128,6 +128,26 @@ cd dashboard && npm install && npm run dev
 
 ## Local Development
 
+### Local custody on Base (work-in-progress)
+
+This fork adds an early Base onchain execution primitive (local custody) via 0x quotes.
+
+**Status:** quoting works; full harness integration (replacing Alpaca) is not done yet.
+
+Allowlisted tokens are currently: USDC, WETH, cbBTC.
+
+Quick quote test:
+
+```bash
+# from repo root
+npm install
+BASE_PRIVATE_KEY=0x... node --loader tsx scripts/base-swap-quote.ts USDC WETH 25
+```
+
+To fully "rip out Alpaca" we still need to refactor the harness + MCP tools to use an onchain execution provider.
+
+
+
 ### Quick start (single command)
 
 ```bash

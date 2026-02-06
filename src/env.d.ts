@@ -5,9 +5,17 @@ export interface Env {
   SESSION: DurableObjectNamespace;
   MAHORAGA_HARNESS?: DurableObjectNamespace;
 
-  ALPACA_API_KEY: string;
-  ALPACA_API_SECRET: string;
+  // Execution mode: "alpaca" (default) or "base" (local custody)
+  EXECUTION_MODE?: "alpaca" | "base";
+
+  // Alpaca (custodial broker execution)
+  ALPACA_API_KEY?: string;
+  ALPACA_API_SECRET?: string;
   ALPACA_PAPER?: string;
+
+  // Base (onchain local custody)
+  BASE_RPC_URL?: string;
+  BASE_PRIVATE_KEY?: string;
   OPENAI_API_KEY?: string;
   OPENAI_BASE_URL?: string;
   ANTHROPIC_API_KEY?: string;
